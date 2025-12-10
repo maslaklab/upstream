@@ -1,0 +1,1 @@
+Beispieldatei um das Projekt zu beschreiben und was die einzelnen R-Dateien machen
